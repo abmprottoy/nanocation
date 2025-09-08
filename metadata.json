@@ -1,0 +1,7 @@
+{
+  "name": "Nanocation: Your AI Learning Adventure",
+  "description": "An AI-powered learning playground! Create amazing scientific diagrams, star in your own comics, travel through history, and visualize your future career, all with a little help from Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

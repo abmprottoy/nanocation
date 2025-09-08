@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nanocation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              border: "#e5e5e5",
+              input: "#e5e5e5",
+              ring: "#FAC748",
+              background: "#FCFCFC",
+              foreground: "#2F2F2F",
+              primary: {
+                DEFAULT: "#FAC748",
+                foreground: "#2F2F2F",
+              },
+              secondary: {
+                DEFAULT: "#F9E9EC",
+                foreground: "#2F2F2F",
+              },
+              destructive: {
+                DEFAULT: "#ef4444",
+                foreground: "#f8fafc",
+              },
+              muted: {
+                DEFAULT: "#f4f4f5",
+                foreground: "#707070",
+              },
+              accent: {
+                DEFAULT: "#FDF4D9",
+                foreground: "#2F2F2F",
+              },
+              popover: {
+                DEFAULT: "#ffffff",
+                foreground: "#2F2F2F",
+              },
+              card: {
+                DEFAULT: "#ffffff",
+                foreground: "#2F2F2F",
+              },
+              dark: {
+                border: "#4A4A4A",
+                input: "#4A4A4A",
+                ring: "#FAC748",
+                background: "#2F2F2F",
+                foreground: "#FCFCFC",
+                primary: {
+                  DEFAULT: "#FAC748",
+                  foreground: "#2F2F2F",
+                },
+                secondary: {
+                  DEFAULT: "#4A4A4A",
+                  foreground: "#FCFCFC",
+                },
+                destructive: {
+                  DEFAULT: "#7f1d1d",
+                  foreground: "#FCFCFC",
+                },
+                muted: {
+                  DEFAULT: "#4A4A4A",
+                  foreground: "#A0A0A0",
+                },
+                accent: {
+                  DEFAULT: "#4A4A4A",
+                  foreground: "#FCFCFC",
+                },
+                popover: {
+                  DEFAULT: "#2F2F2F",
+                  foreground: "#FCFCFC",
+                },
+                card: {
+                  DEFAULT: "#3A3A3A",
+                  foreground: "#FCFCFC",
+                },
+              }
+            },
+            borderRadius: {
+              lg: "0.75rem",
+              md: "0.5rem",
+              sm: "0.25rem",
+            },
+          },
+        },
+      };
+    </script>
+  <style>
+    .grid-pattern {
+        background-color: #FCFCFC;
+        background-image:
+            linear-gradient(rgba(47, 47, 47, 0.08) 1px, transparent 1px),
+            linear-gradient(to right, rgba(47, 47, 47, 0.08) 1px, transparent 1px);
+        background-size: 24px 24px;
+    }
+    .dark .grid-pattern {
+        background-color: #2F2F2F;
+        background-image:
+            linear-gradient(rgba(252, 252, 252, 0.05) 1px, transparent 1px),
+            linear-gradient(to right, rgba(252, 252, 252, 0.05) 1px, transparent 1px);
+        background-size: 24px 24px;
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.17.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="grid-pattern">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
